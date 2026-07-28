@@ -1,0 +1,20 @@
+# Dependency directory
+node_modules/
+
+# Environment variables
+.env
+*.env
+
+# Diagnostic reports and logs
+logs
+*.log
+npm-debug.log*
+
+# Mac / OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Optional IDE configuration files
+.idea/
+.vscode/
